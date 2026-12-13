@@ -7,8 +7,8 @@
 Απαιτείται Python 3.8 ή νεότερη.
 
 ```bash
-git clone <LINK_ΤΟΥ_REPO_ΣΟΥ>
-cd coin_dash
+git clone https://github.com/jimplakias7738-cpu/coin-dash.git
+cd coin-dash
 pip install -r requirements.txt
 python main.py
 ```
